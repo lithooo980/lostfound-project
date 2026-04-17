@@ -1,0 +1,33 @@
+# Node / React
+node_modules/
+build/
+build-check/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Java / Maven
+target/
+.m2/
+.maven-home/
+*.class
+*.jar
+*.war
+
+# Eclipse / IDE files
+.metadata/
+.settings/
+.classpath
+.project
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
